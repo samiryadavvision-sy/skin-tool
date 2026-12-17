@@ -1,0 +1,6 @@
+{
+  "name": "Elite Skin Tool",
+  "description": "Premium dark gaming companion featuring complete strategy guides, character builds, vehicle collections, weapon statistics, and legendary pets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

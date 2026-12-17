@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Elite Skin Tool</string>
+    <string name="app_subtitle">PRO GAMING COMPANION</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_guides">Guides</string>
+    <string name="nav_collection">Collection</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Categories -->
+    <string name="cat_complete_guides">Complete Guides</string>
+    <string name="cat_character_guides">Character Guides</string>
+    <string name="cat_vehicles_collection">Vehicles Collection</string>
+    <string name="cat_weapon_details">Weapon Details</string>
+    <string name="cat_legendary_pets">Legendary Pets</string>
+
+    <!-- About Section -->
+    <string name="about_this_game_title">About This Game</string>
+    <string name="about_this_game_description">Elite Skin Tool is an entertainment application designed for users who enjoy exploring creative character styles, visual concepts, gaming guides, vehicle collections, weapon information, and pet collections.</string>
+    <string name="key_features_title">Key Features</string>
+
+    <!-- Search & Empty States -->
+    <string name="search_hint">Search guides, characters, vehicles, weapons, pets…</string>
+    <string name="no_favorites_title">No Saved Items Yet</string>
+    <string name="no_favorites_subtitle">Tap the heart icon on any guide, character, vehicle, weapon, or pet to bookmark it for instant offline access.</string>
+    <string name="no_search_results">No matching items found. Try another keyword or filter.</string>
+
+    <!-- Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Toggle Favorite</string>
+    <string name="action_search">Search</string>
+    <string name="action_explore">Explore</string>
+
+    <!-- Settings & Info -->
+    <string name="app_info_title">App Information</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+</resources>
