@@ -38,6 +38,7 @@ sealed interface EliteUiState {
 }
 
 enum class CollectionTab(val label: String) {
+  ALL("All Sections"),
   CHARACTERS("Characters"),
   VEHICLES("Vehicles"),
   WEAPONS("Weapons"),
@@ -53,7 +54,7 @@ class EliteViewModel(application: Application) : AndroidViewModel(application) {
   private val isSeeded = MutableStateFlow(false)
 
   val searchQuery = MutableStateFlow("")
-  val selectedCollectionTab = MutableStateFlow(CollectionTab.CHARACTERS)
+  val selectedCollectionTab = MutableStateFlow(CollectionTab.ALL)
 
   private val collectionsFlow = combine(
     repository.guides,

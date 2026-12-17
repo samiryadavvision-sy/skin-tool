@@ -103,7 +103,7 @@ fun HomeScreen(
         subtitle = "8 PRO PLAYBOOKS",
         description = "Beginner to Master tactics, optimal settings, battle strategies & survival fundamentals.",
         badgeText = "GUIDES",
-        imageRes = R.drawable.img_cyber_striker_1797497910168,
+        imageRes = R.drawable.img_hero_kuro_1797505678458,
         accentColor = NeonPurple,
         itemType = ItemType.GUIDE,
         isGuidesRoute = true
@@ -114,7 +114,7 @@ fun HomeScreen(
         subtitle = "6 HERO PROFILES",
         description = "Active abilities, passive skills, squad synergies, and combat stats in detail.",
         badgeText = "HEROES",
-        imageRes = R.drawable.img_cyber_striker_1797497910168,
+        imageRes = R.drawable.img_hero_vortex_1797505678059,
         accentColor = NeonCyan,
         itemType = ItemType.CHARACTER,
         targetTab = CollectionTab.CHARACTERS
@@ -125,7 +125,7 @@ fun HomeScreen(
         subtitle = "6 VEHICLE CLASSES",
         description = "Sports cars, monster trucks, motorcycles, jeeps, special & premium rides.",
         badgeText = "GARAGE",
-        imageRes = R.drawable.img_neon_supercar_1797497911647,
+        imageRes = R.drawable.img_ride_phantom_1797505697382,
         accentColor = NeonMagenta,
         itemType = ItemType.VEHICLE,
         targetTab = CollectionTab.VEHICLES
@@ -136,7 +136,7 @@ fun HomeScreen(
         subtitle = "6 ARSENAL TIERS",
         description = "Assault rifles, snipers, shotguns, SMGs, pistols & special energy launchers.",
         badgeText = "ARSENAL",
-        imageRes = R.drawable.img_plasma_rifle_1797497911456,
+        imageRes = R.drawable.img_arm_nebula_1797505714843,
         accentColor = ElectricBlue,
         itemType = ItemType.WEAPON,
         targetTab = CollectionTab.WEAPONS
@@ -147,7 +147,7 @@ fun HomeScreen(
         subtitle = "6 MYTHIC ALLIES",
         description = "Cyber companions with special buffs, aura ranges, and winning hero combos.",
         badgeText = "PETS",
-        imageRes = R.drawable.img_cyber_panther_1797497910880,
+        imageRes = R.drawable.img_ally_panther_1797505733455,
         accentColor = NeonGold,
         itemType = ItemType.PET,
         targetTab = CollectionTab.PETS
@@ -158,7 +158,7 @@ fun HomeScreen(
         subtitle = "6 INTERACTIVE EMOTES",
         description = "Victory poses, cyber dances, taunts & squad greetings with live action previews.",
         badgeText = "EMOTES",
-        imageRes = R.drawable.img_cyber_striker_1797497910168,
+        imageRes = R.drawable.img_action_salute_1797505760915,
         accentColor = NeonMagenta,
         itemType = ItemType.EMOTE,
         targetTab = CollectionTab.EMOTES
@@ -307,7 +307,7 @@ fun HomeScreen(
               color = MaterialTheme.colorScheme.onBackground
             )
             Text(
-              text = "Swipe horizontally to explore all 5 gaming hubs",
+              text = "Swipe horizontally to explore all 6 gaming hubs",
               style = MaterialTheme.typography.bodySmall,
               color = MaterialTheme.colorScheme.onSurfaceVariant
             )

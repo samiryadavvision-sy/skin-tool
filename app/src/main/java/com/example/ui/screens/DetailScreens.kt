@@ -265,6 +265,7 @@ fun CharacterDetailScreen(
             Column(modifier = Modifier.padding(16.dp)) {
               EliteArtworkBox(
                 itemType = ItemType.CHARACTER,
+                itemId = character.id,
                 accentColorKey = character.accentColorKey,
                 visualVariant = character.visualVariant,
                 contentDescription = character.name,
@@ -402,6 +403,7 @@ fun VehicleDetailScreen(
             Column(modifier = Modifier.padding(16.dp)) {
               EliteArtworkBox(
                 itemType = ItemType.VEHICLE,
+                itemId = vehicle.id,
                 accentColorKey = vehicle.accentColorKey,
                 visualVariant = vehicle.visualVariant,
                 contentDescription = vehicle.name,
@@ -496,6 +498,7 @@ fun WeaponDetailScreen(
             Column(modifier = Modifier.padding(16.dp)) {
               EliteArtworkBox(
                 itemType = ItemType.WEAPON,
+                itemId = weapon.id,
                 accentColorKey = weapon.accentColorKey,
                 visualVariant = weapon.visualVariant,
                 contentDescription = weapon.name,
@@ -604,6 +607,7 @@ fun PetDetailScreen(
             Column(modifier = Modifier.padding(16.dp)) {
               EliteArtworkBox(
                 itemType = ItemType.PET,
+                itemId = pet.id,
                 accentColorKey = pet.accentColorKey,
                 visualVariant = pet.visualVariant,
                 contentDescription = pet.name,
@@ -707,15 +711,8 @@ fun EmoteDetailScreen(
   val context = LocalContext.current
   val haptics = LocalHapticFeedback.current
   val accent = resolveAccentColor(emote.accentColorKey)
-  var isPlaying by remember { mutableStateOf(false) }
-  var loopAction by remember { mutableStateOf(false) }
-
-  LaunchedEffect(isPlaying, loopAction) {
-    if (isPlaying && !loopAction) {
-      delay((emote.durationSec * 1000).toLong())
-      isPlaying = false
-    }
-  }
+  var isPlaying by remember(emote.id) { mutableStateOf(true) }
+  var loopAction by remember(emote.id) { mutableStateOf(true) }
 
   Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
     Column(
@@ -745,9 +742,18 @@ fun EmoteDetailScreen(
           NeonGlowCard(accentColor = accent, cornerRadius = 22.dp) {
             Column(modifier = Modifier.padding(16.dp)) {
               EmoteStagePreview(
+                itemId = emote.id,
+                accentColorKey = emote.accentColorKey,
                 accentColor = accent,
                 visualVariant = emote.visualVariant,
                 isPlaying = isPlaying,
+                durationSec = emote.durationSec,
+                loop = loopAction,
+                onPlaybackFinished = {
+                  if (!loopAction) {
+                    isPlaying = false
+                  }
+                },
                 modifier = Modifier
                   .fillMaxWidth()
                   .height(230.dp)
@@ -823,7 +829,12 @@ fun EmoteDetailScreen(
                 }
                 Switch(
                   checked = loopAction,
-                  onCheckedChange = { loopAction = it },
+                  onCheckedChange = { enabled ->
+                    loopAction = enabled
+                    if (enabled) {
+                      isPlaying = true
+                    }
+                  },
                   modifier = Modifier.testTag("emote_loop_switch")
                 )
               }

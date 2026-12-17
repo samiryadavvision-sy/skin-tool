@@ -3,6 +3,8 @@ package com.example
 import com.example.data.local.ItemType
 import com.example.data.repository.EliteRepository
 import com.example.data.seed.EliteSeedData
+import com.example.ui.components.resolveItemDrawable
+import com.example.ui.viewmodel.CollectionTab
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -52,6 +54,20 @@ class ExampleUnitTest {
     assertEquals(6, EliteSeedData.characters.size)
     assertEquals(6, EliteSeedData.pets.size)
     assertEquals(6, EliteSeedData.emotes.size)
+  }
+
+  @Test
+  fun `all 30 game items map to unique individual drawables`() {
+    val resolvedDrawables = buildList {
+      EliteSeedData.characters.forEach { add(resolveItemDrawable(ItemType.CHARACTER, it.id)) }
+      EliteSeedData.vehicles.forEach { add(resolveItemDrawable(ItemType.VEHICLE, it.id)) }
+      EliteSeedData.weapons.forEach { add(resolveItemDrawable(ItemType.WEAPON, it.id)) }
+      EliteSeedData.pets.forEach { add(resolveItemDrawable(ItemType.PET, it.id)) }
+      EliteSeedData.emotes.forEach { add(resolveItemDrawable(ItemType.EMOTE, it.id)) }
+    }
+    assertEquals(30, resolvedDrawables.size)
+    assertEquals(30, resolvedDrawables.toSet().size)
+    assertEquals(CollectionTab.ALL, CollectionTab.entries.first())
   }
 
   @Test
