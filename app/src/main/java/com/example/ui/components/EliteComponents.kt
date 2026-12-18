@@ -653,7 +653,7 @@ fun EliteLoadingView(modifier: Modifier = Modifier) {
           )
         }
         Image(
-          painter = painterResource(id = R.drawable.ic_launcher_foreground_art_1797497910249),
+          painter = painterResource(id = R.drawable.img_user_game_icon),
           contentDescription = stringResource(R.string.app_name),
           modifier = Modifier
             .size(56.dp)

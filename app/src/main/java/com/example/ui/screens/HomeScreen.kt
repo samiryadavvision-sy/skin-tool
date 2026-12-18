@@ -222,11 +222,11 @@ fun HomeScreen(
             Surface(
               shape = RoundedCornerShape(14.dp),
               border = BorderStroke(1.5.dp, NeonPurple.copy(alpha = 0.7f)),
-              color = Color(0xFF0D081D),
+              color = Color(0xFF000000),
               modifier = Modifier.size(46.dp)
             ) {
               Image(
-                painter = painterResource(id = R.drawable.ic_launcher_foreground_art_1797497910249),
+                painter = painterResource(id = R.drawable.img_user_game_icon),
                 contentDescription = stringResource(R.string.app_name),
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize()
