@@ -111,7 +111,7 @@ fun HomeScreen(
       PromoCategoryCard(
         id = "character_guides",
         title = "Character Guides",
-        subtitle = "6 HERO PROFILES",
+        subtitle = "10 HERO PROFILES",
         description = "Active abilities, passive skills, squad synergies, and combat stats in detail.",
         badgeText = "HEROES",
         imageRes = R.drawable.img_hero_vortex_1797505678059,
@@ -122,7 +122,7 @@ fun HomeScreen(
       PromoCategoryCard(
         id = "vehicles_collection",
         title = "Vehicles Collection",
-        subtitle = "6 VEHICLE CLASSES",
+        subtitle = "10 VEHICLE CLASSES",
         description = "Sports cars, monster trucks, motorcycles, jeeps, special & premium rides.",
         badgeText = "GARAGE",
         imageRes = R.drawable.img_ride_phantom_1797505697382,
@@ -133,7 +133,7 @@ fun HomeScreen(
       PromoCategoryCard(
         id = "weapon_details",
         title = "Weapon Details",
-        subtitle = "6 ARSENAL TIERS",
+        subtitle = "10 ARSENAL TIERS",
         description = "Assault rifles, snipers, shotguns, SMGs, pistols & special energy launchers.",
         badgeText = "ARSENAL",
         imageRes = R.drawable.img_arm_nebula_1797505714843,
@@ -144,7 +144,7 @@ fun HomeScreen(
       PromoCategoryCard(
         id = "legendary_pets",
         title = "Legendary Pets",
-        subtitle = "6 MYTHIC ALLIES",
+        subtitle = "10 MYTHIC ALLIES",
         description = "Cyber companions with special buffs, aura ranges, and winning hero combos.",
         badgeText = "PETS",
         imageRes = R.drawable.img_ally_panther_1797505733455,
@@ -155,7 +155,7 @@ fun HomeScreen(
       PromoCategoryCard(
         id = "emote_actions",
         title = "Emote Actions",
-        subtitle = "6 INTERACTIVE EMOTES",
+        subtitle = "10 INTERACTIVE EMOTES",
         description = "Victory poses, cyber dances, taunts & squad greetings with live action previews.",
         badgeText = "EMOTES",
         imageRes = R.drawable.img_action_salute_1797505760915,

@@ -51,13 +51,15 @@ class ExampleUnitTest {
       weaponCategories
     )
 
-    assertEquals(6, EliteSeedData.characters.size)
-    assertEquals(6, EliteSeedData.pets.size)
-    assertEquals(6, EliteSeedData.emotes.size)
+    assertEquals(10, EliteSeedData.characters.size)
+    assertEquals(10, EliteSeedData.vehicles.size)
+    assertEquals(10, EliteSeedData.weapons.size)
+    assertEquals(10, EliteSeedData.pets.size)
+    assertEquals(10, EliteSeedData.emotes.size)
   }
 
   @Test
-  fun `all 30 game items map to unique individual drawables`() {
+  fun `all 50 game items map to unique individual drawables`() {
     val resolvedDrawables = buildList {
       EliteSeedData.characters.forEach { add(resolveItemDrawable(ItemType.CHARACTER, it.id)) }
       EliteSeedData.vehicles.forEach { add(resolveItemDrawable(ItemType.VEHICLE, it.id)) }
@@ -65,8 +67,8 @@ class ExampleUnitTest {
       EliteSeedData.pets.forEach { add(resolveItemDrawable(ItemType.PET, it.id)) }
       EliteSeedData.emotes.forEach { add(resolveItemDrawable(ItemType.EMOTE, it.id)) }
     }
-    assertEquals(30, resolvedDrawables.size)
-    assertEquals(30, resolvedDrawables.toSet().size)
+    assertEquals(50, resolvedDrawables.size)
+    assertEquals(50, resolvedDrawables.toSet().size)
     assertEquals(CollectionTab.ALL, CollectionTab.entries.first())
   }
 

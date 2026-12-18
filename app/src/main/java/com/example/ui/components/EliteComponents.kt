@@ -396,6 +396,10 @@ fun resolveItemDrawable(itemType: ItemType, itemId: String): Int {
       "nova_spark" -> R.drawable.img_hero_nova_1797505679587
       "kuro_ronin" -> R.drawable.img_hero_kuro_1797505678458
       "zephyr_pulse" -> R.drawable.img_hero_zephyr_1797505679721
+      "valkyrie_flare" -> R.drawable.img_hero_valkyrie_1797584550240
+      "chronos_warden" -> R.drawable.img_hero_chronos_1797584551426
+      "blaze_reaper" -> R.drawable.img_hero_blaze_1797584548601
+      "echo_specter" -> R.drawable.img_hero_echo_1797584552364
       else -> R.drawable.img_hero_vortex_1797505678059
     }
     ItemType.VEHICLE -> when (itemId) {
@@ -405,6 +409,10 @@ fun resolveItemDrawable(itemType: ItemType, itemId: String): Int {
       "nomad_ridge" -> R.drawable.img_ride_nomad_1797505701225
       "spectre_hover" -> R.drawable.img_ride_spectre_1797505699888
       "aether_hyper" -> R.drawable.img_ride_aether_1797505697887
+      "eclipse_gt_rs" -> R.drawable.img_ride_eclipse_1797584552866
+      "ravager_moto_x" -> R.drawable.img_ride_ravager_1797584552133
+      "dune_crawler_v8" -> R.drawable.img_ride_dune_1797584552601
+      "obsidian_monolith" -> R.drawable.img_ride_monolith_1797584554004
       else -> R.drawable.img_ride_phantom_1797505697382
     }
     ItemType.WEAPON -> when (itemId) {
@@ -414,6 +422,10 @@ fun resolveItemDrawable(itemType: ItemType, itemId: String): Int {
       "viper_smgx" -> R.drawable.img_arm_viper_1797505717916
       "pulse_p7" -> R.drawable.img_arm_pulse_1797505718948
       "arccannon_nova" -> R.drawable.img_arm_arccannon_1797505716462
+      "solar_scar_v2" -> R.drawable.img_arm_solar_1797584571237
+      "frostbite_awm" -> R.drawable.img_arm_frostbite_1797584569920
+      "phantom_vector_9" -> R.drawable.img_arm_vector_1797584575452
+      "kryo_revolver_x" -> R.drawable.img_arm_kryo_1797584573863
       else -> R.drawable.img_arm_nebula_1797505714843
     }
     ItemType.PET -> when (itemId) {
@@ -423,6 +435,10 @@ fun resolveItemDrawable(itemType: ItemType, itemId: String): Int {
       "pyro_drake" -> R.drawable.img_ally_drake_1797505734399
       "mecha_hound" -> R.drawable.img_ally_hound_1797505744325
       "nebula_lynx" -> R.drawable.img_ally_lynx_1797505735867
+      "bamboo_panda_x" -> R.drawable.img_ally_panda_1797584573739
+      "astro_corgi" -> R.drawable.img_ally_corgi_1797584576895
+      "venom_viper_bot" -> R.drawable.img_ally_cobra_1797584570649
+      "storm_griffin" -> R.drawable.img_ally_falcon_1797584576105
       else -> R.drawable.img_ally_panther_1797505733455
     }
     ItemType.EMOTE -> when (itemId) {
@@ -432,6 +448,10 @@ fun resolveItemDrawable(itemType: ItemType, itemId: String): Int {
       "apex_victory_flip" -> R.drawable.img_action_flip_1797505762298
       "holo_heart_wave" -> R.drawable.img_action_wave_1797505762573
       "volt_power_pose" -> R.drawable.img_action_volt_1797505762995
+      "cyber_dj_spin" -> R.drawable.img_action_djspin_1797584597586
+      "throne_boss_sit" -> R.drawable.img_action_throne_1797584594341
+      "laser_finger_gun" -> R.drawable.img_action_fingergun_1797584595920
+      "squad_fist_bump" -> R.drawable.img_action_fistbump_1797584595930
       else -> R.drawable.img_action_salute_1797505760915
     }
     ItemType.GUIDE -> R.drawable.img_hero_kuro_1797505678458
@@ -586,11 +606,11 @@ fun SmartphoneUiPreview(
           Text(
             text = when (itemType) {
               ItemType.GUIDE -> "8 GUIDES"
-              ItemType.CHARACTER -> "6 HEROES"
-              ItemType.VEHICLE -> "6 RIDES"
-              ItemType.WEAPON -> "6 ARMS"
-              ItemType.PET -> "6 PETS"
-              ItemType.EMOTE -> "6 EMOTES"
+              ItemType.CHARACTER -> "10 HEROES"
+              ItemType.VEHICLE -> "10 RIDES"
+              ItemType.WEAPON -> "10 ARMS"
+              ItemType.PET -> "10 PETS"
+              ItemType.EMOTE -> "10 EMOTES"
             },
             style = MaterialTheme.typography.labelSmall,
             color = Color(0xFFE2E8F0)
@@ -785,7 +805,7 @@ fun EmoteStagePreview(
           var rotZ = 0f
           var scaleVal = 1f
 
-          when (visualVariant % 6) {
+          when (visualVariant % 10) {
             // 0: Cyber Crown Salute - heroic rise, 3D turn & crisp salute snap
             0 -> {
               val rise = sin((t.coerceIn(0f, 0.45f) / 0.45f) * pi)
@@ -855,7 +875,7 @@ fun EmoteStagePreview(
               scaleVal = 1.04f + 0.08f * hop
             }
             // 5: Volt Power Pose - electric charge vibration & overcharge surge
-            else -> {
+            5 -> {
               if (t < 0.38f) {
                 val p = t / 0.38f
                 offsetXFraction = sin(t * 70f) * 0.05f * p
@@ -868,6 +888,41 @@ fun EmoteStagePreview(
                 rotZ = 4f * sin(p * 4f * pi)
                 rotY = 12f * sin(p * 2f * pi)
               }
+            }
+            // 6: Cyber DJ Spin - bass-drop turntable bounce & scratch sway
+            6 -> {
+              val beat = abs(sin(t * 8f * pi))
+              val scratch = sin(t * 6f * pi)
+              offsetXFraction = 0.07f * scratch
+              offsetYFraction = -0.08f * beat
+              rotZ = 9f * scratch
+              rotY = 18f * cos(t * 4f * pi)
+              scaleVal = 1.04f + 0.10f * beat
+            }
+            // 7: Throne Boss Sit - regal hover float & slow 3D tilt
+            7 -> {
+              val hover = sin(t * 2f * pi)
+              offsetYFraction = -0.12f * (0.5f + 0.5f * hover)
+              rotY = 14f * sin(t * 2f * pi)
+              rotZ = 3f * cos(t * 2f * pi)
+              scaleVal = 1.06f + 0.06f * abs(hover)
+            }
+            // 8: Laser Finger Gun - snappy twin zap recoil & lean
+            8 -> {
+              val snap = abs(sin(t * 6f * pi))
+              val side = sin(t * 3f * pi)
+              offsetXFraction = 0.08f * side
+              offsetYFraction = -0.04f * snap
+              rotZ = -10f * side
+              scaleVal = 1.05f + 0.12f * snap
+            }
+            // 9: Squad Fist Bump - forward punch lunge + shockwave rebound
+            else -> {
+              val punch = sin(t * 2f * pi)
+              val impact = if (t in 0.25f..0.75f) sin(((t - 0.25f) / 0.50f) * pi) else 0f
+              offsetYFraction = -0.05f * impact
+              rotZ = -6f * punch
+              scaleVal = 1.02f + 0.20f * impact
             }
           }
 
@@ -916,9 +971,9 @@ fun EmoteStagePreview(
       )
 
       // Emote-specific signature Canvas FX
-      when (visualVariant % 6) {
-        // Crown silhouette above top-center for Cyber Crown Salute
-        0 -> {
+      when (visualVariant % 10) {
+        // Crown silhouette above top-center for Cyber Crown Salute & Throne Boss Sit
+        0, 7 -> {
           val crownY = size.height * (0.20f - 0.05f * sin(t * 4f * pi))
           val cw = minDim * 0.26f
           val ch = minDim * 0.14f

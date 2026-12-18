@@ -290,6 +290,74 @@ object EliteSeedData {
       description = "Verticality expert who controls rooftops, breaks stalemates, and punishes out-of-position snipers.",
       accentColorKey = "gold",
       visualVariant = 5
+    ),
+    CharacterEntity(
+      id = "valkyrie_flare",
+      name = "Valkyrie Flare",
+      role = "Aerial Striker",
+      abilityName = "Plasma Wing Glide",
+      abilityDescription = "Activates photonic wing thrusters for faster drop speed and a burst shield upon landing.",
+      skillsInfo = "Active: Wing Dive Boost • Passive: +15% damage reduction while airborne or vaulting.",
+      bestCombinations = "Pair with Solar Scar V2, Storm Falcon pet, and Zephyr Pulse for high-ground dominance.",
+      power = 89,
+      mobility = 96,
+      defense = 78,
+      precision = 85,
+      utility = 82,
+      description = "Skyborne cyber-warrior built for rooftop drop ambushes and rapid third-party collapses.",
+      accentColorKey = "magenta",
+      visualVariant = 6
+    ),
+    CharacterEntity(
+      id = "chronos_warden",
+      name = "Chronos Warden",
+      role = "Tactical Controller",
+      abilityName = "Temporal Stasis",
+      abilityDescription = "Emits a chrono-pulse wave that slows nearby enemy reload and heal speed by 25% for 5 seconds.",
+      skillsInfo = "Active: Chrono Pulse Ring • Passive: Tactical equipment cooldowns recover 18% faster.",
+      bestCombinations = "Pair with Frostbite AWM, Aether Fox pet, and Aegis Titan for zone control.",
+      power = 80,
+      mobility = 76,
+      defense = 86,
+      precision = 91,
+      utility = 96,
+      description = "Master tactician who dictates engagement tempo and punishes aggressive compound rushes.",
+      accentColorKey = "cyan",
+      visualVariant = 7
+    ),
+    CharacterEntity(
+      id = "blaze_reaper",
+      name = "Blaze Reaper",
+      role = "Heavy Breacher",
+      abilityName = "Molten Impact",
+      abilityDescription = "Empowers explosives and close-range shotgun blasts to deal 22% bonus armor-shred damage.",
+      skillsInfo = "Active: Armor Shredder Charge • Passive: +20% frag and thermite blast radius.",
+      bestCombinations = "Pair with Hellfire SG-12, Pyro Drake pet, and Vortex Prime for bunker raids.",
+      power = 96,
+      mobility = 72,
+      defense = 90,
+      precision = 79,
+      utility = 80,
+      description = "Relentless frontline breacher clad in heat-forged plating who melts defensive holds.",
+      accentColorKey = "gold",
+      visualVariant = 8
+    ),
+    CharacterEntity(
+      id = "echo_specter",
+      name = "Echo Specter",
+      role = "Drone Specialist",
+      abilityName = "Micro-Recon Ping",
+      abilityDescription = "Deploys an autonomous stealth drone that pings hostile positions inside a 35m radius for 7 seconds.",
+      skillsInfo = "Active: Recon Drone Sweep • Passive: Reveals enemy traps and mines automatically.",
+      bestCombinations = "Pair with Phantom Vector 9, Venom Cobra pet, and Nyx Shadow for intel sweeps.",
+      power = 76,
+      mobility = 88,
+      defense = 72,
+      precision = 90,
+      utility = 97,
+      description = "Cyberpunk recon hacker who illuminates hidden campers before the squad commits to a push.",
+      accentColorKey = "emerald",
+      visualVariant = 9
     )
   )
 
@@ -365,6 +433,54 @@ object EliteSeedData {
       description = "Collector-tier holographic coupe featuring reactive neon chassis lighting, silent electric drive, and ultra-fast turbo recovery.",
       accentColorKey = "gold",
       visualVariant = 5
+    ),
+    VehicleEntity(
+      id = "eclipse_gt_rs",
+      name = "Eclipse GT-RS",
+      category = "Sports Cars",
+      speed = 96,
+      handling = 93,
+      durability = 68,
+      topSpeedLabel = "165 km/h",
+      description = "Track-tuned electric blue cyber coupe with active aero spoiler and crisp drift stability across winding asphalt.",
+      accentColorKey = "blue",
+      visualVariant = 6
+    ),
+    VehicleEntity(
+      id = "ravager_moto_x",
+      name = "Ravager Moto-X",
+      category = "Motorcycles",
+      speed = 94,
+      handling = 97,
+      durability = 52,
+      topSpeedLabel = "159 km/h",
+      description = "Armored neon magenta street superbike featuring hubless gyro wheels for pinpoint canyon turns and rapid escapes.",
+      accentColorKey = "magenta",
+      visualVariant = 7
+    ),
+    VehicleEntity(
+      id = "dune_crawler_v8",
+      name = "Dune Crawler V8",
+      category = "Jeeps",
+      speed = 80,
+      handling = 86,
+      durability = 92,
+      topSpeedLabel = "130 km/h",
+      description = "Reinforced tactical desert 4x4 with roll-cage armor, high-traction tires, and roof floodlights for night rotations.",
+      accentColorKey = "gold",
+      visualVariant = 8
+    ),
+    VehicleEntity(
+      id = "obsidian_monolith",
+      name = "Obsidian Monolith",
+      category = "Premium Vehicles",
+      speed = 88,
+      handling = 85,
+      durability = 96,
+      topSpeedLabel = "144 km/h",
+      description = "Executive-grade armored stealth hyper-SUV wrapped in faceted obsidian composite with violet laser headlamps.",
+      accentColorKey = "purple",
+      visualVariant = 9
     )
   )
 
@@ -452,6 +568,62 @@ object EliteSeedData {
       bestAttachments = "Overcharged Capacitor • Integrated Holo Core",
       accentColorKey = "gold",
       visualVariant = 5
+    ),
+    WeaponEntity(
+      id = "solar_scar_v2",
+      name = "Solar Scar V2",
+      category = "Assault Rifles",
+      damage = 87,
+      accuracy = 85,
+      range = 84,
+      reloadSpeed = 80,
+      fireRate = 79,
+      description = "Gold-plated plasma carbine delivering high armor penetration and ultra-steady mid-range full-auto sprays.",
+      bestAttachments = "Tactical Holo Sight • Titanium Muzzle Brake • Extended Mag",
+      accentColorKey = "gold",
+      visualVariant = 6
+    ),
+    WeaponEntity(
+      id = "frostbite_awm",
+      name = "Frostbite AWM",
+      category = "Sniper Rifles",
+      damage = 99,
+      accuracy = 97,
+      range = 98,
+      reloadSpeed = 56,
+      fireRate = 32,
+      description = "Cryo-cooled precision bolt sniper built for extreme-distance eliminations with minimal bullet drop.",
+      bestAttachments = "6x Cryo Ballistic Scope • Subzero Suppressor • Quick Cheek Pad",
+      accentColorKey = "blue",
+      visualVariant = 7
+    ),
+    WeaponEntity(
+      id = "phantom_vector_9",
+      name = "Phantom Vector 9",
+      category = "SMGs",
+      damage = 66,
+      accuracy = 82,
+      range = 49,
+      reloadSpeed = 94,
+      fireRate = 99,
+      description = "Ultra-compact magenta drum SMG tuned for unmatched close-quarters fire rate and snappy ADS strafing.",
+      bestAttachments = "Neon Laser Module • Extended Drum Mag • Reflex Micro Dot",
+      accentColorKey = "magenta",
+      visualVariant = 8
+    ),
+    WeaponEntity(
+      id = "kryo_revolver_x",
+      name = "Kryo Revolver X",
+      category = "Pistols",
+      damage = 78,
+      accuracy = 89,
+      range = 58,
+      reloadSpeed = 76,
+      fireRate = 54,
+      description = "Heavy ionized hand cannon capable of two-tapping unhelmeted enemies at close-to-mid distances.",
+      bestAttachments = "Holographic Micro Sight • Heavy Stabilizer Barrel",
+      accentColorKey = "cyan",
+      visualVariant = 9
     )
   )
 
@@ -545,6 +717,66 @@ object EliteSeedData {
       cooldownStat = 92,
       accentColorKey = "gold",
       visualVariant = 5
+    ),
+    PetEntity(
+      id = "bamboo_panda_x",
+      name = "Shadow Panda X",
+      rarity = "Mythic",
+      abilityName = "Zen Leech",
+      abilityDescription = "Restores 15 HP instantly upon every takedown while wearing tactical vest armor.",
+      skillDescription = "Reduces flinch under heavy fire and boosts melee strike recovery.",
+      petCombinations = "Best with Blaze Reaper & Hellfire SG-12 for relentless multi-kills.",
+      supportStat = 95,
+      speedStat = 82,
+      auraRange = 84,
+      cooldownStat = 86,
+      accentColorKey = "gold",
+      visualVariant = 6
+    ),
+    PetEntity(
+      id = "astro_corgi",
+      name = "Astro Corgi",
+      rarity = "Epic",
+      abilityName = "Supply Sniffer",
+      abilityDescription = "Highlights nearby Level 3 armor, medkits, and ammo crates within 35 meters on your HUD.",
+      skillDescription = "Cuts early-game looting time in half for faster first-circle rotations.",
+      petCombinations = "Best with Chronos Warden & Nomad Ridge 4x4 for fast squad gearing.",
+      supportStat = 88,
+      speedStat = 90,
+      auraRange = 94,
+      cooldownStat = 85,
+      accentColorKey = "cyan",
+      visualVariant = 7
+    ),
+    PetEntity(
+      id = "venom_viper_bot",
+      name = "Venom Cobra",
+      rarity = "Legendary",
+      abilityName = "Toxin Pulse",
+      abilityDescription = "Delays enemy shield regeneration by 2 seconds after landing consecutive shots.",
+      skillDescription = "Enhances suppressed weapon stealth and reduces crouch movement noise.",
+      petCombinations = "Best with Echo Specter & Phantom Vector 9 for flank ambushes.",
+      supportStat = 84,
+      speedStat = 92,
+      auraRange = 86,
+      cooldownStat = 89,
+      accentColorKey = "emerald",
+      visualVariant = 8
+    ),
+    PetEntity(
+      id = "storm_griffin",
+      name = "Storm Falcon",
+      rarity = "Mythic",
+      abilityName = "Skyward Glide",
+      abilityDescription = "Increases parachute dive and glider glide velocity by 30% for first-drop priority.",
+      skillDescription = "Marks enemy squads landing in the same drop zone during descent.",
+      petCombinations = "Best with Valkyrie Flare & Solar Scar V2 for hot-drop dominance.",
+      supportStat = 86,
+      speedStat = 99,
+      auraRange = 95,
+      cooldownStat = 90,
+      accentColorKey = "blue",
+      visualVariant = 9
     )
   )
 
@@ -638,6 +870,66 @@ object EliteSeedData {
       flairRating = 94,
       accentColorKey = "gold",
       visualVariant = 5
+    ),
+    EmoteEntity(
+      id = "cyber_dj_spin",
+      name = "Cyber DJ Spin",
+      category = "Dance",
+      rarity = "Mythic",
+      durationSec = 3.5f,
+      actionCue = "Holographic Turntable Mix",
+      comboTip = "Drop this emote in the victory circle to sync neon rhythm pulses with teammates.",
+      description = "Summons twin holographic cyan turntables and scratches radiant bass waves into the air.",
+      styleScore = 97,
+      energyLevel = 94,
+      flairRating = 96,
+      accentColorKey = "cyan",
+      visualVariant = 6
+    ),
+    EmoteEntity(
+      id = "throne_boss_sit",
+      name = "Throne Boss Sit",
+      category = "Victory",
+      rarity = "Mythic",
+      durationSec = 3.2f,
+      actionCue = "Champion Throne Hover",
+      comboTip = "Unleash right after capturing the final zone to claim the lobby crown.",
+      description = "Materializes a floating golden-violet energy throne and reclines effortlessly above a crown aura.",
+      styleScore = 99,
+      energyLevel = 86,
+      flairRating = 98,
+      accentColorKey = "gold",
+      visualVariant = 7
+    ),
+    EmoteEntity(
+      id = "laser_finger_gun",
+      name = "Laser Finger Gun",
+      category = "Taunt",
+      rarity = "Legendary",
+      durationSec = 2.4f,
+      actionCue = "Double Neon Zap Taunt",
+      comboTip = "Trigger after an impossible long-shot or slick flank knock.",
+      description = "Winks and fires playful double neon magenta laser blasts accompanied by comic star sparks.",
+      styleScore = 91,
+      energyLevel = 90,
+      flairRating = 95,
+      accentColorKey = "magenta",
+      visualVariant = 8
+    ),
+    EmoteEntity(
+      id = "squad_fist_bump",
+      name = "Squad Fist Bump",
+      category = "Greeting",
+      rarity = "Epic",
+      durationSec = 2.6f,
+      actionCue = "Co-op Synergy Salute",
+      comboTip = "Use at spawn or right after a clutch squad revive to rally your duo.",
+      description = "Extends an energized emerald gauntlet forward with an explosive shockwave greeting ring.",
+      styleScore = 89,
+      energyLevel = 92,
+      flairRating = 91,
+      accentColorKey = "emerald",
+      visualVariant = 9
     )
   )
 }

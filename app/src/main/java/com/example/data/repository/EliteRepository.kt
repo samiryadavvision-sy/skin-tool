@@ -29,22 +29,22 @@ class EliteRepository(private val dao: EliteDao) {
     dao.observeSettings().map { it ?: AppSettingsEntity() }
 
   suspend fun ensureSeeded() {
-    if (dao.countGuides() == 0) {
+    if (dao.countGuides() != EliteSeedData.guides.size) {
       dao.insertGuides(EliteSeedData.guides)
     }
-    if (dao.countCharacters() == 0) {
+    if (dao.countCharacters() != EliteSeedData.characters.size) {
       dao.insertCharacters(EliteSeedData.characters)
     }
-    if (dao.countVehicles() == 0) {
+    if (dao.countVehicles() != EliteSeedData.vehicles.size) {
       dao.insertVehicles(EliteSeedData.vehicles)
     }
-    if (dao.countWeapons() == 0) {
+    if (dao.countWeapons() != EliteSeedData.weapons.size) {
       dao.insertWeapons(EliteSeedData.weapons)
     }
-    if (dao.countPets() == 0) {
+    if (dao.countPets() != EliteSeedData.pets.size) {
       dao.insertPets(EliteSeedData.pets)
     }
-    if (dao.countEmotes() == 0) {
+    if (dao.countEmotes() != EliteSeedData.emotes.size) {
       dao.insertEmotes(EliteSeedData.emotes)
     }
     if (dao.getSettingsOnce() == null) {
